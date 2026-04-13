@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>シェア買い | お魚屋さん かぎや</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Hiragino Kaku Gothic ProN', 'ヒラギノ角ゴ ProN W3', Meiryo, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+  }
+  header {
+    background: #06C755;
+    color: white;
+    text-align: center;
+    padding: 20px 16px 16px;
+  }
+  header .shop-name { font-size: 13px; opacity: 0.85; margin-bottom: 4px; }
+  header h1 { font-size: 26px; font-weight: bold; letter-spacing: 2px; }
+  header p { font-size: 13px; opacity: 0.85; margin-top: 6px; }
+  .products { padding: 16px; max-width: 480px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+  .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card-header { display: flex; align-items: center; gap: 12px; padding: 14px 16px 10px; }
+  .emoji { font-size: 36px; line-height: 1; }
+  .card-title h2 { font-size: 17px; font-weight: bold; color: #222; }
+  .card-title .tag { display: inline-block; font-size: 11px; background: #e8f9ef; color: #06C755; border: 1px solid #06C755; border-radius: 20px; padding: 2px 8px; margin-top: 4px; font-weight: bold; }
+  .tag.season { background: #fff4e5; color: #e07b00; border-color: #e07b00; }
+  .card-body { padding: 0 16px 14px; font-size: 13px; color: #666; line-height: 1.6; }
+  .card-footer { padding: 0 16px 16px; }
+  .btn-apply { display: block; width: 100%; background: #06C755; color: white; text-align: center; padding: 13px; border-radius: 8px; font-size: 15px; font-weight: bold; text-decoration: none; letter-spacing: 1px; transition: background 0.2s; }
+  .btn-apply:active { background: #04a344; }
+  .btn-apply.disabled { background: #ccc; pointer-events: none; }
+  .deadline { font-size: 12px; color: #e05a00; font-weight: bold; margin-bottom: 8px; }
+  .deadline.none { color: #aaa; font-weight: normal; }
+  footer { text-align: center; padding: 24px 16px; font-size: 12px; color: #aaa; }
+</style>
+</head>
+<body>
+<header>
+  <div class="shop-name">お魚屋さん かぎや</div>
+  <h1>🛒 シェア買い</h1>
+  <p>まとめて注文でお得に！</p>
+</header>
+<div class="products">
+  <div class="card">
+    <div class="card-header">
+      <div class="emoji">🦀</div>
+      <div class="card-title">
+        <h2>セコガニの沖漬け</h2>
+        <span class="tag">受付中</span>
+      </div>
+    </div>
+    <div class="card-body"><p>濃厚な内子・外子が絶品。沖漬けにすることで旨味がぎゅっと凝縮。ご飯のお供に最高です。</p></div>
+    <div class="card-footer">
+      <div class="deadline">締切：未定</div>
+      <a href="FORM_URL_SEKOGANI" class="btn-apply disabled">申し込む</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header">
+      <div class="emoji">🐟</div>
+      <div class="card-title">
+        <h2>明太子</h2>
+        <span class="tag">受付中</span>
+      </div>
+    </div>
+    <div class="card-body"><p>ピリッとした辛みが食欲をそそる本格明太子。そのままでも、料理に使っても◎</p></div>
+    <div class="card-footer">
+      <div class="deadline">締切：未定</div>
+      <a href="FORM_URL_MENTAIKO" class="btn-apply disabled">申し込む</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header">
+      <div class="emoji">🥚</div>
+      <div class="card-title">
+        <h2>たらこ</h2>
+        <span class="tag">受付中</span>
+      </div>
+    </div>
+    <div class="card-body"><p>やさしい塩味のたらこ。パスタ・おにぎり・焼きたらこなど使い方いろいろ。</p></div>
+    <div class="card-footer">
+      <div class="deadline">締切：未定</div>
+      <a href="FORM_URL_TARAKO" class="btn-apply disabled">申し込む</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header">
+      <div class="emoji">🦞</div>
+      <div class="card-title">
+        <h2>年末用 伊勢海老</h2>
+        <span class="tag season">年末限定</span>
+      </div>
+    </div>
+    <div class="card-body"><p>お正月の食卓を豪華に彩る伊勢海老。年末のシェア買いで特別価格に。</p></div>
+    <div class="card-footer">
+      <div class="deadline">締切：未定</div>
+      <a href="FORM_URL_ISEEBI" class="btn-apply disabled">申し込む</a>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header">
+      <div class="emoji">🦐</div>
+      <div class="card-title">
+        <h2>クリスマス用 オマールテール</h2>
+        <span class="tag season">クリスマス限定</span>
+      </div>
+    </div>
+    <div class="card-body"><p>特別な日のディナーに。肉厚で贅沢なオマールのテール。ソテー・グリルで映えます。</p></div>
+    <div class="card-footer">
+      <div class="deadline">締切：未定</div>
+      <a href="FORM_URL_HOMARD" class="btn-apply disabled">申し込む</a>
+    </div>
+  </div>
+</div>
+<footer>© お魚屋さん かぎや (鍵谷商店)</footer>
+</body>
+</html>
